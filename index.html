@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOOD HUB</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&family=Pacifico&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <nav>
+    <a href="#" id="homeLink">🍢Home</a>
+
+    <a href="#" id="cartLink" class="cart-wrapper">
+        🛒 Cart
+        <span id="cartCount" class="cart-badge">0</span>
+    </a>
+
+    <button id="themeToggle">🌙</button>
+</nav>
+    <h1>
+        <span class="food-text">FOOD</span>
+        <span class="hub-text">HUB</span>
+    </h1>
+</header>
+
+<div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search food...">
+</div>
+
+<main>
+    <!-- <-- Home Page -->
+    <div id="homePage" class="container">
+        <div class="card">
+            <img src="images/burger.jpg" alt="Tasty Burger">
+            <h3>Tasty Burger</h3>
+            <p>৳500</p>
+            <button onclick="viewDetails('Tasty Burger', 500 , 'images/burger.jpg')">Details</button>
+            <button onclick="addToCart('Tasty Burger', 500)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/pizza.jpg" alt="Cheese Pizza"> 
+            <h3>Cheese Pizza</h3>
+            <p>৳800</p>
+            <button onclick="viewDetails('Cheese Pizza', 800, 'images/pizza.jpg')">Details</button>
+            <button onclick="addToCart('Cheese Pizza', 800)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/pasta.jpg" alt="Italian Pasta">
+            <h3>Italian Pasta</h3>
+            <p>৳700</p>
+            <button onclick="viewDetails('Italian Pasta', 700, 'images/pasta.jpg')">Details</button>
+            <button onclick="addToCart('Italian Pasta', 700)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/salad.jpg" alt="Fresh Salad">
+            <h3>Fresh Salad</h3>
+            <p>৳400</p>
+            <button onclick="viewDetails('Fresh Salad', 400, 'images/salad.jpg')">Details</button>
+            <button onclick="addToCart('Fresh Salad', 400)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/sushi.jpg" alt="Sushi Platter">
+            <h3>Sushi Platter</h3>
+            <p>৳1200</p>
+            <button onclick="viewDetails('Sushi Platter', 1200, 'images/sushi.jpg')">Details</button>
+            <button onclick="addToCart('Sushi Platter', 1200)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/icecream.jpg" alt="Ice Cream">
+            <h3>Ice Cream</h3>
+            <p>৳300</p>
+            <button onclick="viewDetails('Ice Cream', 300, 'images/icecream.jpg')">Details</button>
+            <button onclick="addToCart('Ice Cream', 300)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/sandwich.jpg" alt="Club Sandwich">
+            <h3>Club Sandwich</h3>
+            <p>৳350</p>
+            <button onclick="viewDetails('Club Sandwich', 350, 'images/sandwich.jpg')">Details</button>
+            <button onclick="addToCart('Club Sandwich', 350)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/friedrice.jpg" alt="Fried Rice">
+            <h3>Fried Rice</h3>
+            <p>৳450</p>
+            <button onclick="viewDetails('Fried Rice', 450, 'images/friedrice.jpg')">Details</button>
+            <button onclick="addToCart('Fried Rice', 450)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/noodles.jpg" alt="Noodles">
+            <h3>Noodles</h3>
+            <p>৳400</p>
+            <button onclick="viewDetails('Noodles', 400, 'images/noodles.jpg')">Details</button>
+            <button onclick="addToCart('Noodles', 400)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/chicken.jpg" alt="Grilled Chicken">
+            <h3>Grilled Chicken</h3>
+            <p>৳700</p>
+            <button onclick="viewDetails('Grilled Chicken', 700, 'images/chicken.jpg')">Details</button>
+            <button onclick="addToCart('Grilled Chicken', 700)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/fish.jpg" alt="Fried Fish">
+            <h3>Fried Fish</h3>
+            <p>৳650</p>
+            <button onclick="viewDetails('Fried Fish', 650, 'images/fish.jpg')">Details</button>
+            <button onclick="addToCart('Fried Fish', 650)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/prawn.jpg" alt="Prawn Curry">
+            <h3>Prawn Curry</h3>
+            <p>৳900</p>
+            <button onclick="viewDetails('Prawn Curry', 900, 'images/prawn.jpg')">Details</button>
+            <button onclick="addToCart('Prawn Curry', 900)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/biryani.jpg" alt="Chicken Biryani">
+            <h3>Chicken Biryani</h3>
+            <p>৳800</p>
+            <button onclick="viewDetails('Chicken Biryani', 800, 'images/biryani.jpg')">Details</button>
+            <button onclick="addToCart('Chicken Biryani', 800)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/vegroll.jpg" alt="Veg Roll">
+            <h3>Veg Roll</h3>
+            <p>৳350</p>
+            <button onclick="viewDetails('Veg Roll', 350, 'images/vegroll.jpg')">Details</button>
+            <button onclick="addToCart('Veg Roll', 350)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/momos.jpg" alt="Chicken Momos">
+            <h3>Chicken Momos</h3>
+            <p>৳400</p>
+            <button onclick="viewDetails('Chicken Momos', 400, 'images/momos.jpg')">Details</button>
+            <button onclick="addToCart('Chicken Momos', 400)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/samosa.jpg" alt="Samosa">
+            <h3>Samosa</h3>
+            <p>৳150</p>
+            <button onclick="viewDetails('Samosa', 150, 'images/samosa.jpg')">Details</button>
+            <button onclick="addToCart('Samosa', 150)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/chococake.jpg" alt="Choco Cake">
+            <h3>Choco Cake</h3>
+            <p>৳450</p>
+            <button onclick="viewDetails('Choco Cake', 450, 'images/chococake.jpg')">Details</button>
+            <button onclick="addToCart('Choco Cake', 450)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/coffee.jpg" alt="Coffee">
+            <h3>Coffee</h3>
+            <p>৳200</p>
+            <button onclick="viewDetails('Coffee', 200, 'images/coffee.jpg')">Details</button>
+            <button onclick="addToCart('Coffee', 200)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/tea.jpg" alt="Tea">
+            <h3>Tea</h3>
+            <p>৳100</p>
+            <button onclick="viewDetails('Tea', 100, 'images/tea.jpg')">Details</button>
+            <button onclick="addToCart('Tea', 100)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- Details Page -->
+    <div id="detailsPage" class="details" ></div>
+
+    <!-- Cart Page -->
+    <div id="cartPage"></div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
